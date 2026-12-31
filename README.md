@@ -13,14 +13,14 @@ I'm a third-year computer science student in Delhi, building AI and web tools, m
 
 ## Projects
 
-<h3><a href="https://github.com/GlitchedAkshit/Tracemind-AI"><img src="https://raw.githubusercontent.com/GlitchedAkshit/GlitchedAkshit/main/assets/tracemind.webp" width="140" align="left" alt="">TraceMind AI</a></h3>
-<p>Finds the likely root cause of an outage from logs, traces, metrics and deployments, with evidence for each answer. It ranked the right cause first for 87% of 46 synthetic faults, against 54% for a rules-only baseline.</p>
-<p><sub>FastAPI, PostgreSQL, Next.js, TypeScript, Docker</sub></p>
-<br clear="left">
-
 <h3><a href="https://github.com/GlitchedAkshit/Aether"><img src="https://raw.githubusercontent.com/GlitchedAkshit/GlitchedAkshit/main/assets/aether.webp" width="140" align="left" alt="">Aether</a></h3>
 <p>A see-through layer over the Windows desktop that you control with your bare hands, through a webcam. It shows live PC stats, maps the devices on the Wi-Fi and runs typed or spoken commands through a local AI model, without any cloud service.</p>
 <p><sub>Python, MediaPipe, React, TypeScript, Three.js, Tauri, Ollama</sub></p>
+<br clear="left">
+
+<h3><a href="https://github.com/GlitchedAkshit/Tracemind-AI"><img src="https://raw.githubusercontent.com/GlitchedAkshit/GlitchedAkshit/main/assets/tracemind.webp" width="140" align="left" alt="">TraceMind AI</a></h3>
+<p>Finds the likely root cause of an outage from logs, traces, metrics and deployments, with evidence for each answer. It ranked the right cause first for 87% of 46 synthetic faults, against 54% for a rules-only baseline.</p>
+<p><sub>FastAPI, PostgreSQL, Next.js, TypeScript, Docker</sub></p>
 <br clear="left">
 
 <h3><a href="https://github.com/GlitchedAkshit/SIH-fake-identity-screening"><img src="https://raw.githubusercontent.com/GlitchedAkshit/GlitchedAkshit/main/assets/identity-screening.webp" width="140" align="left" alt="">Identity Screening</a></h3>
